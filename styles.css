@@ -1,0 +1,128 @@
+/* ── Reset & Base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 15px;
+  background: #f5f6fa;
+  color: #2d2d2d;
+  padding: 32px 24px;
+}
+
+/* ── Typography ── */
+h1 { font-size: 22px; font-weight: 600; color: #c0392b; margin-bottom: 24px; }
+h2 { font-size: 17px; font-weight: 600; color: #2d2d2d; margin-bottom: 16px; }
+h3 { font-size: 14px; font-weight: 600; color: #666; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+p  { line-height: 1.6; color: #555; }
+
+/* ── Layout ── */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #c0392b;
+  padding-bottom: 12px;
+  margin-bottom: 28px;
+}
+
+header span {
+  font-size: 13px;
+  font-weight: 500;
+  color: #888;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  padding: 4px 14px;
+}
+
+section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  border: 1px solid #e8e8e8;
+}
+
+/* ── Inputs ── */
+input {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  padding: 9px 12px;
+  margin: 8px 0;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #2d2d2d;
+  background: #fafafa;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #c0392b;
+  background: #fff;
+}
+
+/* ── Buttons ── */
+button {
+  padding: 9px 18px;
+  margin: 6px 4px 6px 0;
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover   { background: #a93226; }
+button:disabled { background: #ccc; cursor: not-allowed; }
+
+/* ── Contact List ── */
+ul { list-style: none; }
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  border-left: 4px solid #c0392b;
+}
+
+li button {
+  margin-left: auto;
+  padding: 5px 10px;
+  font-size: 13px;
+  background: transparent;
+  color: #c0392b;
+  border: 1px solid #c0392b;
+  border-radius: 5px;
+}
+
+li button:hover { background: #c0392b; color: #fff; }
+
+/* ── Aperçu ── */
+.apercu {
+  background: #f0f4ff;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #444;
+  border-left: 3px solid #5c7cfa;
+}
+
+/* ── Misc ── */
+small  { color: #999; font-size: 12px; }
+strong { font-weight: 600; }
